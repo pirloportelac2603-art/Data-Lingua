@@ -1,0 +1,658 @@
+.hero {
+    display: flex;
+    padding: 70px 30px;
+    background-color: #0d0d0d;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+
+.text-hero {
+    flex: 1;
+    margin-left: 100px;
+}
+
+.btn-j {
+    font-family: 'Outfit';
+    font-weight: bold;
+    font-size: 18px;
+    background: #8c1dcc;
+    color: white;
+    border-radius: 50px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(140, 29, 204, 0.3);
+}
+
+.btn-j:hover {
+    background: #a33ce6;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(140, 29, 204, 0.5);
+}
+
+h1 {
+    font-size: 64px;
+    background: linear-gradient(to right, #fff, #8c1dcc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+}
+
+.image-hero {
+    width: 500px;
+    border-radius: 24px;
+    box-shadow: 0 0 50px rgba(140, 29, 204, 0.3);
+    margin-right: 100px;
+}
+
+.hero-2 {
+    display: flex;
+    gap: 40px;
+    padding: 70px 100px;
+    background-color: #0d0d0d;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card {
+    width: 30%;
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    border-color: #8c1dcc;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(140, 29, 204, 0.2);
+}
+
+.card h2 {
+    color: #8c1dcc;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    z-index: 1;
+}
+
+.card p {
+    color: #b0b0b0;
+    font-size: 1rem;
+    line-height: 1.6;
+    z-index: 1;
+}
+
+
+
+
+/* Databases */
+
+.hero-data {
+    text-align: center;
+    padding: 20px 30px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+
+.card-mysql {
+    display: flex;
+    gap: 40px;
+    padding: 60px 100px;
+    background-color: #0d0d0d;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.card-mysql img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 50px rgba(140, 29, 204, 0.3);
+}
+
+.card-mysql h2 {
+    color: #8c1dcc;
+    margin-bottom: 15px;
+    font-size: 50px;
+}
+
+.card-postgres {
+    display: flex;
+    gap: 40px;
+    padding: 60px 100px;
+    background-color: #0d0d0d;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.card-postgres img {
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 50px rgba(140, 29, 204, 0.3);
+}
+
+.card-postgres h2 {
+    color: #8c1dcc;
+    margin-bottom: 15px;
+    font-size: 50px;
+}
+
+
+.title-table {
+    text-align: center;
+    margin-top: 20px;
+    color: #8c1dcc;
+    margin-bottom: 15px;
+    font-size: 50px;
+}
+
+.table-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto 50px auto;
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid rgba(138, 43, 226, 0.3);
+    background: rgba(255, 255, 255, 0.02);
+    transition: all 0.4s ease;
+}
+
+.table-container:hover {
+    transform: translateY(-10px);
+    border-color: #8c1dcc;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(140, 29, 204, 0.2);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: transparent;
+    text-align: left;
+
+}
+
+th {
+    background-color: #8c1dcc;
+    color: white;
+    padding: 18px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--text-dim);
+    vertical-align: top;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+td ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+td li {
+    margin-bottom: 5px;
+    color: var(--text-dim);
+}
+
+.baner-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto;
+}
+
+.baner-img img {
+    width: 60%;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(140, 29, 204, 0.2);
+    transition: transform 0.3s ease;
+}
+
+/*Grammar*/
+
+.title-compare {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.conten-compare {
+    display: flex;
+    gap: 40px;
+    padding: 60px 100px;
+    background-color: #0d0d0d;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.grammar img {
+
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(140, 29, 204, 0.2);
+    border: 1px solid #8c1dcc;
+    transition: transform 0.3s ease;
+}
+
+.comparative {
+    margin-bottom: 55px;
+    border-radius: 15px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(140, 29, 204, 0.3);
+    border: 1px solid #8c1dcc;
+}
+
+.superlative {
+    border-radius: 15px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(140, 29, 204, 0.3);
+    border: 1px solid #8c1dcc;
+    margin-bottom: 55px;
+}
+
+.highlight {
+    font-weight: bold;
+    color: #8c1dcc;
+}
+
+h2 {
+    color: #8c1dcc;
+}
+
+.sentense {
+    border-radius: 15px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(140, 29, 204, 0.3);
+    border: 1px solid #8c1dcc;
+}
+
+.sentense li {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sentense strong {
+    color: #8c1dcc;
+}
+
+
+/*Games*/
+
+.game-title {
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+
+.question-container {
+    border: 1px solid #8c1dcc;
+    width: 40%;
+    height: auto;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 40px;
+    box-shadow: 0 4px 15px rgba(140, 29, 204, 0.3);
+}
+
+
+.progress{
+    display: flex;
+    justify-content: space-between;
+    color: #b0b0b0;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    
+}
+
+.percent{
+  background-color: #202020;
+  border-radius: 20px;
+  padding: 10px 15px;
+}
+
+.question-number{
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+
+.question-text {
+    color: #8c1dcc;
+    margin-bottom: 30px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.option-btn {
+    padding: 10px 20px;
+    border: 1px solid #8c1dcc;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    background-color: #8c1dcc;
+}
+
+
+.option-btn:disabled {
+    opacity: 0.6;
+    background-color: #0d0d0d;
+    border: 1px solid #8c1dcc;
+}
+
+.option-btn:disabled:hover {
+    background-color: #0d0d0d;
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+.option-btn:hover {
+    background: #a33ce6;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(140, 29, 204, 0.5);
+}
+
+.content-next-btn{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.next-btn {
+    padding: 10px 20px;
+    border: 1px solid #8c1dcc;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    background-color: #8c1dcc;
+}
+
+.next-btn:hover {
+    background: #a33ce6;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(140, 29, 204, 0.5);
+}
+
+.start-screen {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 50px 40px;
+    border: 1px solid rgba(140, 29, 204, 0.3);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    box-shadow: 0 4px 15px rgba(140, 29, 204, 0.3);
+}
+
+.start-screen p {
+    color: #b0b0b0;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* responsive */
+
+@media (max-width: 868px) {
+
+    /* Hero principal */
+    .hero {
+        flex-direction: column-reverse;
+        padding: 40px 20px;
+        min-height: auto;
+        text-align: center;
+    }
+
+    .text-hero {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    .image-hero {
+        width: 90%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    /* Cards de características */
+    .hero-2 {
+        flex-direction: column;
+        padding: 40px 20px;
+        margin-top: 0;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    /* Sección databases */
+    .hero-data {
+        margin-left: 20px;
+        margin-right: 20px;
+        padding: 40px 10px;
+    }
+
+    .card-mysql {
+        flex-direction: column;
+        padding: 30px 20px;
+        margin-left: 0;
+        margin-right: 0;
+        gap: 20px;
+    }
+
+    .card-mysql h2 {
+        font-size: 32px;
+    }
+
+    .card-mysql img {
+        width: 100%;
+    }
+
+    .card-postgres {
+        flex-direction: column;
+        padding: 30px 20px;
+        margin-left: 0;
+        margin-right: 0;
+        gap: 20px;
+    }
+
+    .card-postgres h2 {
+        font-size: 32px;
+    }
+
+    .card-postgres img {
+        width: 100%;
+    }
+
+    /* Tabla */
+    .title-table {
+        font-size: 32px;
+    }
+
+    .table-container {
+        width: 95%;
+    }
+
+    th,
+    td {
+        padding: 12px 10px;
+        font-size: 0.9rem;
+    }
+
+    /* Banner imagen */
+    .baner-img img {
+        width: 90%;
+    }
+
+
+    /* Sección grammar / compare */
+    .title-compare {
+        padding: 40px 20px;
+    }
+
+    .conten-compare {
+        flex-direction: column;
+        padding: 30px 20px;
+        margin-left: 0;
+        margin-right: 0;
+        gap: 20px;
+    }
+
+    .grammar img {
+        margin-top: 0;
+        width: 100%;
+    }
+
+    .comparative,
+    .superlative,
+    .sentense {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Game */
+    .question-container {
+        width: 90%;
+        padding-top: 20px;
+    }
+
+    .progress {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .option-btn {
+        display: block;
+        width: calc(100% - 40px);
+        margin: 0 auto 12px auto;
+    }
+
+    .start-screen {
+        max-width: 90%;
+        padding: 30px 20px;
+    }
+
+    .game-title {
+        padding: 15px 10px;
+    }
+}
+
+/* celulares */
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .btn-j {
+        font-size: 15px;
+        padding: 8px 12px;
+    }
+
+    .card h2 {
+        font-size: 1.4rem;
+    }
+
+    .card-mysql h2,
+    .card-postgres h2 {
+        font-size: 26px;
+    }
+
+    .title-table {
+        font-size: 26px;
+    }
+
+    th {
+        font-size: 0.85rem;
+        padding: 10px 8px;
+    }
+
+    td {
+        font-size: 0.8rem;
+        padding: 10px 8px;
+    }
+
+    /* Game */
+    .question-container {
+        width: 95%;
+    }
+
+    .question-text h2 {
+        font-size: 1.1rem;
+    }
+
+    .option-btn {
+        font-size: 0.9rem;
+        padding: 8px 15px;
+    }
+
+    .start-screen {
+        max-width: 95%;
+        padding: 25px 15px;
+    }
+
+    .start-screen p {
+        font-size: 0.95rem;
+    }
+}
